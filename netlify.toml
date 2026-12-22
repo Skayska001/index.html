@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static HTML: no framework, no dependencies.
+# The page is stored in a file named "LDT", so the build publishes it as the home page.
+[build]
+  command = "mkdir -p dist && cp LDT dist/index.html"
+  publish = "dist"
