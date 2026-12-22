@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LDT Consulting — Company Registration & Business Support Services</title>
+<meta name="description" content="LDT Consulting handles company registration, compliance and business support for business owners — from start-up to growth. Free quote available.">
+<meta name="theme-color" content="#081A3F">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23081A3F'/%3E%3Cpath fill='%23F2BC2E' d='M8 17h4v8H8zM14 12h4v13h-4zM20 7h4v18h-4z'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --navy-950:#050F26;
+  --navy-900:#081A3F;
+  --navy-800:#0B2559;
+  --navy-700:#0F3278;
+  --blue-500:#1D5BD8;
+  --gold-300:#F8D46A;
+  --gold-400:#F2BC2E;
+  --gold-500:#E0A00F;
+  --gold-800:#8A5F00;
+  --paper:#F5F2EA;
+  --paper-2:#ECE8DC;
+  --card:#FFFDF8;
+  --ink:#0A1730;
+  --muted:#566079;
+  --line:rgba(10,23,48,.12);
+  --line-strong:rgba(10,23,48,.28);
+  --radius:20px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --font-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --font-body:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-mono:"DM Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font-body);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3{font-family:var(--font-display);margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,3.2vw + 1rem,3.2rem);line-height:1.05;letter-spacing:-.025em;font-weight:700}
+h3{font-size:1.2rem;line-height:1.25;letter-spacing:-.01em;font-weight:700}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--blue-500);outline-offset:3px;border-radius:6px}
+.on-dark :focus-visible,.nav:not(.scrolled):not(.open) :focus-visible{outline-color:var(--gold-300)}
+
+.wrap{width:min(1180px,100% - clamp(40px,8vw,80px));margin-inline:auto}
+.section{padding-block:clamp(72px,10vw,128px)}
+.skip{position:absolute;left:16px;top:-60px;background:var(--gold-400);color:var(--navy-900);padding:10px 16px;border-radius:10px;font-weight:600;z-index:100;transition:top .2s}
+.skip:focus{top:12px}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.ico{width:1.25em;height:1.25em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;font-family:var(--font-mono);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-800)}
+.eyebrow::before{content:"";width:13px;height:12px;flex:none;
+  background:
+    linear-gradient(var(--gold-500),var(--gold-500)) 0 100%/3px 5px no-repeat,
+    linear-gradient(var(--gold-500),var(--gold-500)) 5px 100%/3px 8px no-repeat,
+    linear-gradient(var(--gold-500),var(--gold-500)) 10px 100%/3px 12px no-repeat}
+.on-dark .eyebrow{color:var(--gold-300)}
+.head{max-width:700px;margin-bottom:clamp(36px,5vw,60px)}
+.head p:not(.eyebrow){margin-top:18px;color:var(--muted);font-size:1.125rem}
+.on-dark .head p:not(.eyebrow){color:rgba(255,255,255,.72)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:54px;padding:0 1.6em;border-radius:999px;border:1.5px solid transparent;font:inherit;font-weight:600;font-size:1rem;text-decoration:none;white-space:nowrap;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s,background-color .25s,border-color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-sm{min-height:44px;padding:0 1.15em;font-size:.94rem}
+.btn-gold{background:linear-gradient(180deg,var(--gold-300),var(--gold-400));color:var(--navy-900);box-shadow:0 12px 28px -12px rgba(242,188,46,.75),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn-gold:hover{box-shadow:0 18px 34px -12px rgba(242,188,46,.85),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn-ghost{border-color:rgba(255,255,255,.32);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn-navy{background:var(--navy-900);color:#fff}
+.btn-navy:hover{background:var(--navy-700)}
+.btn-outline{border-color:var(--line-strong);color:var(--ink)}
+.btn-outline:hover{border-color:var(--ink)}
+.link-arrow{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--gold-500);padding-bottom:3px}
+.link-arrow .ico{transition:transform .25s var(--ease)}
+.link-arrow:hover .ico{transform:translateX(4px)}
+
+/* Scroll progress + reveal */
+.progress{position:fixed;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--gold-500),var(--gold-300));transform:scaleX(0);transform-origin:0 50%;z-index:70}
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease) var(--d,0ms),transform .8s var(--ease) var(--d,0ms)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* Nav */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;color:#fff;transition:background-color .3s,color .3s,box-shadow .3s}
+.nav.scrolled,.nav.open{background:rgba(245,242,234,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand .mark{width:62px;height:34px;display:block}
+.nav.scrolled .brand,.nav.open .brand{color:var(--navy-800)}
+.brand-word{padding-left:12px;border-left:1.5px solid currentColor;font-family:var(--font-display);font-weight:700;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;line-height:1.9}
+.nav-links{display:flex;gap:6px}
+.nav-links a{padding:10px 14px;border-radius:999px;text-decoration:none;font-size:.95rem;font-weight:500;opacity:.85;transition:opacity .2s,background-color .2s}
+.nav-links a:hover{opacity:1;background:rgba(127,127,127,.14)}
+.nav-cta{display:flex;align-items:center;gap:8px}
+.menu-btn{display:none;width:44px;height:44px;border:0;border-radius:50%;background:none;color:inherit;cursor:pointer;position:relative}
+.menu-btn span{position:absolute;left:12px;right:12px;height:2px;background:currentColor;border-radius:2px;transition:transform .3s var(--ease),top .3s var(--ease)}
+.menu-btn span:first-child{top:17px}
+.menu-btn span:last-child{top:25px}
+.nav.open .menu-btn span:first-child{top:21px;transform:rotate(45deg)}
+.nav.open .menu-btn span:last-child{top:21px;transform:rotate(-45deg)}
+
+/* Hero */
+.hero{position:relative;overflow:clip;color:#fff;padding:clamp(120px,14vw,170px) 0 clamp(130px,15vw,200px);
+  background:
+    radial-gradient(900px 620px at 88% 18%,rgba(29,91,216,.5),transparent 62%),
+    radial-gradient(700px 480px at -5% 105%,rgba(224,160,15,.16),transparent 60%),
+    var(--navy-900)}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);
+  background-size:56px 56px;
+  -webkit-mask-image:radial-gradient(ellipse 60% 70% at 75% 40%,#000,transparent 75%);mask-image:radial-gradient(ellipse 60% 70% at 75% 40%,#000,transparent 75%)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(40px,6vw,80px);align-items:center}
+.hero h1{font-size:clamp(2.6rem,5.4vw + 1rem,4.9rem);line-height:.98;letter-spacing:-.035em;font-weight:800}
+.swoosh{position:relative;white-space:nowrap;color:var(--gold-400)}
+.swoosh svg{position:absolute;left:-3%;bottom:-.2em;width:106%;height:.3em;fill:var(--gold-400);animation:wipe 1s 1s var(--ease) both}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.lede{margin-top:28px;max-width:33em;font-size:clamp(1.08rem,.5vw + 1rem,1.25rem);color:rgba(255,255,255,.78)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.hero-trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:36px;font-family:var(--font-mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.hero-trust li{display:inline-flex;align-items:center;gap:8px}
+.hero-trust .ico{color:var(--gold-400);width:1.1em;height:1.1em;stroke-width:2.6}
+.rise{animation:rise .9s var(--ease) both;animation-delay:calc(var(--i,0)*90ms + 120ms)}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+
+.hero-art{position:relative;justify-self:center;width:min(100%,430px);transform:translateY(var(--py,0px))}
+.doc-back{position:absolute;inset:0;border-radius:22px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.14);transform:rotate(-5deg) translate(-12px,10px)}
+.doc{position:relative;background:var(--card);color:var(--ink);border-radius:22px;padding:26px 26px 34px;transform:rotate(2.2deg);box-shadow:0 44px 80px -32px rgba(0,0,0,.65)}
+.doc-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.doc-head .mark{width:76px;height:42px;color:var(--navy-800)}
+.mono{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.doc-for{margin:18px 0 8px}
+.doc-for strong{display:block;font-family:var(--font-display);font-size:1.3rem;letter-spacing:-.01em;line-height:1.3}
+.doc-row{display:flex;align-items:baseline;gap:10px;padding:10px 0;font-size:.92rem;animation:rowIn .6s var(--ease) both;animation-delay:calc(.9s + var(--i)*.28s)}
+@keyframes rowIn{from{opacity:0;transform:translateX(-10px)}}
+.doc-row i{flex:1;min-width:12px;border-bottom:1.5px dotted var(--line-strong);transform:translateY(-3px)}
+.doc-row b{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-mono);font-weight:500;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--navy-700)}
+.tick{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--gold-400);color:var(--navy-900);align-self:center}
+.tick .ico{width:11px;height:11px;stroke-width:3.4}
+.pulse{width:8px;height:8px;margin:0 5px;border-radius:50%;background:var(--blue-500);align-self:center;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(29,91,216,.18)}}
+.doc-foot{margin-top:14px;padding-top:16px;border-top:1px solid var(--line)}
+.seal{position:absolute;right:-30px;bottom:-44px;width:122px;height:122px;transform:rotate(-10deg);filter:drop-shadow(0 14px 18px rgba(0,0,0,.35))}
+.seal-ring{transform-origin:60px 60px;animation:spin 40s linear infinite}
+.seal-text{font-family:var(--font-display);font-size:8px;font-weight:700;fill:var(--navy-900)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{position:absolute;left:-34px;top:-18px;display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:var(--navy-950);border:1px solid rgba(248,212,106,.45);color:#fff;font-size:.86rem;font-weight:600;box-shadow:0 14px 30px -12px rgba(0,0,0,.6);animation:rise .9s var(--ease) 1.2s both}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold-400)}
+.hero-edge{position:absolute;left:0;bottom:-1px;width:100%;height:clamp(56px,9vw,120px);display:block}
+
+/* Marquee */
+.strip{padding:22px 0 0}
+.strip-inner{display:flex;align-items:center;gap:24px}
+.strip-label{flex:none;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.marquee{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee-track{display:flex;width:max-content;animation:marquee 38s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee ul{display:flex;align-items:center;gap:40px;padding-right:40px}
+.marquee li{display:inline-flex;align-items:center;gap:40px;font-family:var(--font-display);font-weight:700;font-size:1.15rem;letter-spacing:-.01em;color:var(--navy-800);white-space:nowrap}
+.marquee li::after{content:"";width:7px;height:7px;background:var(--gold-500);transform:rotate(45deg)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* Why / features */
+.why-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(40px,6vw,88px);align-items:start}
+.why-intro{position:sticky;top:120px}
+.why-intro p:not(.eyebrow){margin:20px 0 28px;color:var(--muted);font-size:1.125rem}
+.features{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.feature{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px;transition:border-color .3s,box-shadow .3s}
+.feature:hover{border-color:var(--gold-500);box-shadow:0 24px 44px -28px rgba(10,23,48,.35)}
+.feature:nth-child(odd){margin-bottom:28px}
+.feature:nth-child(even){margin-top:28px}
+.tile{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--navy-900);color:var(--gold-400);margin-bottom:22px}
+.tile .ico{width:24px;height:24px}
+.feature p{margin-top:10px;color:var(--muted);font-size:1rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:clamp(48px,7vw,88px) 0 0;border-top:1px solid var(--line-strong)}
+.stats div{display:flex;flex-direction:column-reverse;padding:26px 24px 0 0}
+.stats div+div{padding-left:24px;border-left:1px solid var(--line)}
+.stats dd{margin:0;font-family:var(--font-display);font-weight:800;font-size:clamp(2.4rem,4vw,3.6rem);line-height:1;letter-spacing:-.03em;color:var(--navy-800);font-variant-numeric:tabular-nums}
+.stats dt{margin-top:10px;color:var(--muted);font-size:.95rem;line-height:1.4}
+
+/* Services */
+.services{background:linear-gradient(180deg,var(--paper),var(--paper-2))}
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cat{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px 24px 14px}
+.cat-wide{grid-column:span 2}
+.cat-head{display:flex;align-items:flex-start;gap:14px;margin-bottom:18px}
+.cat-head .tile{margin:0;flex:none;width:44px;height:44px;border-radius:12px}
+.cat-head .tile .ico{width:22px;height:22px}
+.cat-head p{margin-top:4px;color:var(--muted);font-size:.92rem;line-height:1.45}
+.cat-count{margin-left:auto;flex:none;padding:4px 10px;border-radius:999px;background:var(--paper-2);font-family:var(--font-mono);font-size:.7rem;letter-spacing:.06em;color:var(--muted);white-space:nowrap}
+.cat-wide .svc-list{columns:2;column-gap:32px}
+.svc-list li{border-top:1px dashed var(--line-strong);break-inside:avoid}
+.svc{display:flex;align-items:center;justify-content:space-between;gap:12px;width:calc(100% + 20px);min-height:48px;margin-inline:-10px;padding:8px 10px;border:0;border-radius:10px;background:none;font:inherit;font-size:.95rem;line-height:1.35;text-align:left;color:var(--ink);cursor:pointer;transition:background-color .2s}
+.svc:hover{background:rgba(242,188,46,.14)}
+.svc::after{content:"";flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line-strong);
+  background:linear-gradient(currentColor,currentColor) center/10px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 10px no-repeat;
+  transition:transform .3s var(--ease),background-color .2s,border-color .2s}
+.svc[aria-pressed="true"]{background:rgba(242,188,46,.2)}
+.svc[aria-pressed="true"]::after{border-color:var(--gold-500);transform:scale(1.08);
+  background:var(--gold-400) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23081A3F' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/14px no-repeat}
+.cat-cta{grid-column:span 2;justify-content:center;gap:22px;padding:clamp(28px,4vw,44px);border:0;color:#fff;position:relative;overflow:hidden;
+  background:radial-gradient(520px 300px at 100% 0%,rgba(29,91,216,.55),transparent 65%),var(--navy-900)}
+.cat-cta h3{font-size:clamp(1.5rem,2.2vw,2rem);letter-spacing:-.02em}
+.cat-cta p{color:rgba(255,255,255,.75);max-width:34em}
+.cat-cta .btn{align-self:flex-start}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);counter-reset:step}
+.step{position:relative;padding-top:28px;border-top:1.5px dashed var(--line-strong)}
+.step::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;background:var(--gold-500);transform:rotate(45deg)}
+.step-n{font-family:var(--font-display);font-weight:800;font-size:3.4rem;line-height:1;letter-spacing:-.04em;color:var(--navy-800)}
+.step h3{margin-top:14px;font-size:1.3rem}
+.step p{margin-top:10px;color:var(--muted)}
+
+/* Packages */
+.pricing{background:var(--paper-2)}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.plan{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px 30px 30px}
+.plan-for{margin-top:8px;color:var(--muted);font-size:.98rem;min-height:3.1em}
+.plan h3{font-size:1.5rem;letter-spacing:-.02em}
+.price{margin-top:22px;padding-top:22px;border-top:1px dashed var(--line-strong)}
+.price strong{display:block;font-family:var(--font-display);font-weight:800;font-size:2.5rem;line-height:1;letter-spacing:-.03em}
+.price span{display:block;margin-top:8px;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.plan ul{display:grid;gap:12px;margin:26px 0 30px}
+.plan li{display:flex;align-items:flex-start;gap:12px;font-size:.98rem;line-height:1.45}
+.plan li .tick{margin-top:2px;align-self:flex-start}
+.plan .btn{margin-top:auto;width:100%}
+.plan.featured{margin-block:-16px;padding-block:50px 46px;border-color:transparent;color:#fff;
+  background:radial-gradient(420px 300px at 100% 0%,rgba(29,91,216,.6),transparent 65%),var(--navy-900);
+  box-shadow:0 40px 70px -36px rgba(8,26,63,.75),inset 0 0 0 1.5px rgba(248,212,106,.55)}
+.plan.featured .plan-for,.plan.featured .price span{color:rgba(255,255,255,.7)}
+.plan.featured .price{border-color:rgba(255,255,255,.25)}
+.plan.featured .price strong{color:var(--gold-300)}
+.ribbon{position:absolute;top:18px;right:18px;padding:5px 12px;border-radius:999px;background:var(--gold-400);color:var(--navy-900);font-family:var(--font-mono);font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.plans-note{margin-top:clamp(40px,5vw,56px);text-align:center;color:var(--muted)}
+.plans-note a{color:var(--ink);font-weight:600;text-decoration-color:var(--gold-500);text-decoration-thickness:2px;text-underline-offset:4px}
+
+/* Testimonials */
+.voices{position:relative;overflow:clip;color:#fff;background:radial-gradient(800px 500px at 0% 0%,rgba(29,91,216,.4),transparent 60%),var(--navy-900)}
+.watermark{position:absolute;right:-7%;top:50%;width:min(78vw,860px);height:auto;aspect-ratio:200/110;transform:translateY(-50%) rotate(-8deg);opacity:.06;color:#fff;pointer-events:none}
+.voices .wrap{position:relative}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.quote{display:flex;flex-direction:column;gap:22px;margin:0;padding:30px;border-radius:24px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.quote-top{display:flex;align-items:center;justify-content:space-between}
+.quote-mark{font-family:var(--font-display);font-weight:800;font-size:4rem;line-height:.6;height:28px;color:var(--gold-400)}
+.client-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 10px;border-radius:999px;background:#fff;color:var(--navy-800);font-family:var(--font-mono);font-size:.66rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase}
+.client-badge .mark{width:33px;height:18px}
+.quote blockquote{margin:0;font-size:1.1rem;line-height:1.55}
+.quote figcaption{display:flex;align-items:center;gap:14px;margin-top:auto;padding-top:20px;border-top:1px dashed rgba(255,255,255,.22)}
+.avatar{display:grid;place-items:center;flex:none;width:46px;height:46px;border-radius:50%;background:linear-gradient(180deg,var(--gold-300),var(--gold-500));color:var(--navy-900);font-family:var(--font-display);font-weight:800}
+.quote figcaption strong{display:block;line-height:1.3}
+.quote figcaption span span{display:block;color:rgba(255,255,255,.68);font-size:.9rem}
+
+/* Contact */
+.contact-card{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:center;padding:clamp(32px,6vw,76px);border-radius:32px;color:#fff;
+  background:radial-gradient(700px 420px at 100% 0%,rgba(29,91,216,.6),transparent 62%),var(--navy-900)}
+.contact-card .edge{position:absolute;left:0;bottom:0;width:100%;height:70px;opacity:.9;pointer-events:none}
+.contact-card h2{font-size:clamp(2.2rem,4vw + 1rem,4rem);letter-spacing:-.035em;line-height:.98}
+.contact-card h2 em{font-style:normal;color:var(--gold-400)}
+.contact-card>div{position:relative}
+.contact-card .lede{margin-top:22px}
+.contact-list{display:grid;gap:12px}
+.contact-row{display:flex;align-items:center;gap:16px;padding:16px 20px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);text-decoration:none;transition:background-color .25s,border-color .25s,transform .25s var(--ease)}
+.contact-row:hover{background:rgba(255,255,255,.12);border-color:var(--gold-400);transform:translateX(4px)}
+.contact-row .tile{margin:0;flex:none;background:var(--gold-400);color:var(--navy-900)}
+.contact-row small{display:block;font-family:var(--font-mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.contact-row strong{display:block;font-family:var(--font-display);font-size:clamp(1.15rem,1.4vw + .8rem,1.6rem);letter-spacing:-.01em;line-height:1.25;overflow-wrap:anywhere}
+.contact-row>.ico{margin-left:auto;color:var(--gold-400)}
+
+/* Footer */
+.footer{background:var(--navy-950);color:rgba(255,255,255,.72);padding:56px 0 110px;font-size:.95rem}
+.footer-top{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:32px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.12)}
+.footer .brand{color:#fff}
+.footer .brand .mark{width:80px;height:44px}
+.tagline{margin-top:16px;font-family:var(--font-mono);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-300)}
+.footer nav{display:flex;flex-wrap:wrap;gap:8px 28px}
+.footer a{text-decoration:none}
+.footer nav a:hover,.footer-contact a:hover{color:#fff}
+.footer-contact{display:grid;gap:6px;text-align:right}
+.footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:26px;font-size:.86rem;color:rgba(255,255,255,.55)}
+
+/* Floating quote bar */
+.quote-bar{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100vw - 24px);padding:8px 8px 8px 20px;border-radius:999px;background:var(--navy-950);border:1px solid rgba(248,212,106,.4);color:#fff;box-shadow:0 24px 50px -16px rgba(5,15,38,.7);
+  transform:translate(-50%,150%);opacity:0;visibility:hidden;transition:transform .5s var(--ease),opacity .3s,visibility 0s .5s}
+.quote-bar.show{transform:translate(-50%,0);opacity:1;visibility:visible;transition-delay:0s}
+.quote-bar p{min-width:0;font-size:.92rem;line-height:1.2}
+.quote-bar p strong{color:var(--gold-300)}
+.qb-clear{min-height:44px;padding:0 10px;border:0;background:none;color:rgba(255,255,255,.72);font:inherit;font-size:.88rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.qb-clear:hover{color:#fff}
+
+/* Responsive */
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{margin-top:28px}
+  .why-grid{grid-template-columns:1fr}
+  .why-intro{position:static}
+  .cats{grid-template-columns:1fr 1fr}
+  .cat-cta{grid-column:span 1}
+  .plans{grid-template-columns:1fr;max-width:540px;margin-inline:auto}
+  .plan.featured{margin-block:0;padding-block:44px 34px}
+  .plan-for{min-height:0}
+  .quotes{grid-template-columns:1fr;max-width:640px}
+  .contact-card{grid-template-columns:1fr}
+}
+@media (max-width:880px){
+  .menu-btn{display:block}
+  .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:8px clamp(20px,4vw,40px) 20px;background:var(--paper);box-shadow:0 24px 40px -24px rgba(10,23,48,.4)}
+  .nav.open .nav-links{display:flex}
+  .nav-links a{padding:14px 4px;border-radius:0;border-bottom:1px solid var(--line);font-size:1.05rem;opacity:1}
+  .strip-label{display:none}
+}
+@media (max-width:680px){
+  .cats{grid-template-columns:1fr}
+  .cat-wide{grid-column:auto}
+  .cat-wide .svc-list{columns:1}
+  .features{grid-template-columns:1fr}
+  .feature:nth-child(odd),.feature:nth-child(even){margin:0}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div{padding:22px 16px 22px 0}
+  .stats div+div{padding-left:0;border-left:0}
+  .stats div:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
+  .stats div:nth-child(n+3){border-top:1px solid var(--line)}
+  .steps{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+  .chip{left:-6px}
+  .seal{right:-10px;width:104px;height:104px}
+  .footer-contact{text-align:left}
+  .contact-card{border-radius:24px}
+  .contact-row{padding:14px}
+}
+@media (max-width:400px){
+  .brand-word{display:none}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .js .reveal{opacity:1;transform:none}
+  .marquee-track{animation:none!important;width:auto}
+  .marquee ul{flex-wrap:wrap;gap:12px 28px;padding:0}
+  .marquee ul[aria-hidden]{display:none}
+  .marquee li{gap:28px}
+  .hero-art{transform:none}
+}
+</style>
+</head>
+<body id="top">
+
+<div class="progress" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Icon + logo sprite -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="ldt-mark" viewBox="0 0 200 110">
+    <path fill="currentColor" d="M10 8h21v62h27v19H10z"/>
+    <path fill="currentColor" fill-rule="evenodd" d="M64 8h30a40.5 40.5 0 0 1 0 81H64zM85 27v43h9a21.5 21.5 0 0 0 0-43z"/>
+    <path fill="currentColor" d="M136 8h56v19h-17.5v62h-21V27H136z"/>
+    <path fill="#F2BC2E" d="M87 51h6v12h-6zM95 44h6v19h-6zM103 37h6v26h-6z"/>
+    <path fill="#F2BC2E" d="M2 96c58 16 150 6 197-46-48 38-128 50-197 46z"/>
+  </symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a8.5 8.5 0 0 0-7.3 12.9L3.5 20.5l4.7-1.2A8.5 8.5 0 1 0 12 3z"/><path d="M9.2 8.6c-.5 2.6 3.2 6.5 5.9 6.1l.7-1.3-1.7-1.1-.9.6c-.9-.4-1.8-1.4-2.1-2.2l.7-.8-1-1.8z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l5 5 9-10"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5.2a3 3 0 0 1 0 5.6M18 14.3c1.8.9 3 2.9 3 5.7"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M2 21h20M8 7h4M8 11h4M8 15h4"/></symbol>
+  <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3zM9 8h6M9 12h6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+  <symbol id="i-landmark" viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M9.7 21V10M14.3 21V10M19 21V10M2 10l10-6 10 6z"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1L19 8a2.1 2.1 0 0 0-3-3L5 16l-1 4zM14 7l3 3"/></symbol>
+</svg>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="LDT Consulting — back to top">
+      <svg class="mark" viewBox="0 0 200 110" aria-hidden="true"><use href="#ldt-mark"/></svg>
+      <span class="brand-word">Consulting</span>
+    </a>
+    <nav class="nav-links" id="menu" aria-label="Primary">
+      <a href="#why">Why LDT</a>
+      <a href="#services">Services</a>
+      <a href="#packages">Packages</a>
+      <a href="#testimonials">Testimonials</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-gold btn-sm" href="#contact">Free quote</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero on-dark">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow rise" style="--i:0">Company registration &amp; business support</p>
+      <h1 class="rise" style="--i:1">Let's build your business <span class="swoosh">together.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M2 20C90 26 220 18 298 2 220 12 90 18 2 20Z"/></svg></span></h1>
+      <p class="lede rise" style="--i:2">From start-up to growth, LDT Consulting takes care of your registrations, compliance and paperwork — so you can get on with running the business.</p>
+      <div class="hero-actions rise" style="--i:3">
+        <a class="btn btn-gold" href="https://wa.me/27795444339?text=Hi%20LDT%20Consulting%2C%20I%27d%20like%20a%20free%20quote%20for%20my%20business." target="_blank" rel="noopener">
+          <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Get a free quote on WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#services">Explore services</a>
+      </div>
+      <ul class="hero-trust rise" style="--i:4">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Professional</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Reliable</li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Affordable</li>
+      </ul>
+    </div>
+
+    <!-- Illustrative "business file" -->
+    <div class="hero-art" aria-hidden="true">
+      <div class="doc-back"></div>
+      <div class="doc rise" style="--i:3">
+        <div class="doc-head">
+          <svg class="mark" viewBox="0 0 200 110"><use href="#ldt-mark"/></svg>
+          <span class="mono">Business file</span>
+        </div>
+        <div class="doc-for">
+          <span class="mono">Prepared for</span>
+          <strong>Your Company (Pty) Ltd</strong>
+        </div>
+        <div class="doc-row" style="--i:0"><span>Company registration</span><i></i><b>Registered <span class="tick"><svg class="ico"><use href="#i-check"/></svg></span></b></div>
+        <div class="doc-row" style="--i:1"><span>SARS tax clearance</span><i></i><b>Issued <span class="tick"><svg class="ico"><use href="#i-check"/></svg></span></b></div>
+        <div class="doc-row" style="--i:2"><span>CSD supplier profile</span><i></i><b>Active <span class="tick"><svg class="ico"><use href="#i-check"/></svg></span></b></div>
+        <div class="doc-row" style="--i:3"><span>B-BBEE</span><i></i><b>Applied <span class="tick"><svg class="ico"><use href="#i-check"/></svg></span></b></div>
+        <div class="doc-row" style="--i:4"><span>COIDA</span><i></i><b>In progress <span class="pulse"></span></b></div>
+        <div class="doc-foot"><span class="mono">Handled by LDT Consulting</span></div>
+
+        <svg class="seal" viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="58" fill="#F2BC2E"/>
+          <circle cx="60" cy="60" r="58" fill="none" stroke="#F8D46A" stroke-width="2"/>
+          <circle cx="60" cy="60" r="33" fill="none" stroke="#081A3F" stroke-opacity=".4" stroke-dasharray="2 3"/>
+          <path id="seal-arc" fill="none" d="M60 60m-42 0a42 42 0 1 1 84 0a42 42 0 1 1-84 0"/>
+          <g class="seal-ring">
+            <text class="seal-text"><textPath href="#seal-arc" textLength="258" lengthAdjust="spacing">YOUR BUSINESS • OUR PRIORITY •</textPath></text>
+          </g>
+          <use href="#ldt-mark" x="36" y="46.8" width="48" height="26.4" style="color:#081A3F"/>
+        </svg>
+      </div>
+      <span class="chip">Free quote available</span>
+    </div>
+  </div>
+
+  <svg class="hero-edge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#F5F2EA" d="M0 120V80C360 130 1000 110 1440 20V120Z"/>
+    <path fill="#F2BC2E" d="M0 80C360 130 1000 110 1440 20 1000 92 360 112 0 80Z"/>
+  </svg>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="strip">
+  <div class="wrap strip-inner">
+    <span class="strip-label">Paperwork we handle</span>
+    <div class="marquee">
+      <div class="marquee-track">
+        <ul>
+          <li>Company registration</li><li>SARS</li><li>CSD</li><li>B-BBEE</li><li>CIDB</li><li>NHBRC</li><li>COIDA</li><li>NCR</li><li>ECA</li><li>SNUPIT</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Company registration</li><li>SARS</li><li>CSD</li><li>B-BBEE</li><li>CIDB</li><li>NHBRC</li><li>COIDA</li><li>NCR</li><li>ECA</li><li>SNUPIT</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ WHY / FEATURES ============ -->
+<section class="section" id="why">
+  <div class="wrap">
+    <div class="why-grid">
+      <div class="why-intro reveal">
+        <p class="eyebrow">Why LDT</p>
+        <h2>Professional. Reliable. Affordable.</h2>
+        <p>Running a business is hard enough without forms, portals and deadlines. We take the admin off your desk — from start-up to growth, we've got you covered.</p>
+        <a class="link-arrow" href="#services">See all 35 services <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+
+      <div class="features" data-stagger>
+        <article class="feature reveal">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg></span>
+          <h3>Fast &amp; efficient service</h3>
+          <p>We move quickly on every application and keep you updated until it's done — no chasing required.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span>
+          <h3>Accuracy &amp; compliance</h3>
+          <p>Every form is checked before it goes in, so your documents are right and your business stays compliant.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>
+          <h3>Expert support</h3>
+          <p>Clear answers from people who work with SARS, CSD, CIDB, NHBRC and COIDA processes every day.</p>
+        </article>
+        <article class="feature reveal">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></span>
+          <h3>Your growth is our goal</h3>
+          <p>From your first registration to being tender-ready, we stay with you as the business grows.</p>
+        </article>
+      </div>
+    </div>
+
+    <dl class="stats reveal">
+      <div><dt>services under one roof</dt><dd data-count="35">35</dd></div>
+      <div><dt>areas of business support</dt><dd data-count="6">6</dd></div>
+      <div><dt>team for all your paperwork</dt><dd>1</dd></div>
+      <div><dt>to get a tailored quote</dt><dd>R0</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="section services" id="services">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Our services</p>
+      <h2>Everything your business needs on paper.</h2>
+      <p>35 services, organised into six areas. Tap any service to add it to your free quote request.</p>
+    </div>
+
+    <div class="cats" data-stagger>
+
+      <article class="cat cat-wide reveal">
+        <div class="cat-head">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-building"/></svg></span>
+          <div><h3>Company registration &amp; changes</h3><p>Start a company or non-profit, and keep its records up to date.</p></div>
+          <span class="cat-count">11 services</span>
+        </div>
+        <ul class="svc-list">
+          <li><button type="button" class="svc" aria-pressed="false">New Company Registration</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Company Name Reservation</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Name Reservation with Association</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Company Name Change</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Company Address Change</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Director Amendment</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Director Contact Change</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">MOI &amp; Company Registration Documents Request</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Non-Profit Company Registration</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Non-Profit Company Constitution</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Foreigner Verification Assurance &amp; Company Registration</button></li>
+        </ul>
+      </article>
+
+      <article class="cat reveal">
+        <div class="cat-head">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-brief"/></svg></span>
+          <div><h3>Tender readiness</h3><p>Get on the supplier database and ready to bid.</p></div>
+          <span class="cat-count">6</span>
+        </div>
+        <ul class="svc-list">
+          <li><button type="button" class="svc" aria-pressed="false">CSD Registration &amp; Amendment</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">CSD User Profile &amp; Amendment</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">CSD Reports Reprint</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">B-BBEE Application &amp; Renewals</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Tender Updates</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Document Pricing</button></li>
+        </ul>
+      </article>
+
+      <article class="cat reveal">
+        <div class="cat-head">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-receipt"/></svg></span>
+          <div><h3>Tax &amp; banking</h3><p>Stay in good standing with SARS and get your account open.</p></div>
+          <span class="cat-count">4</span>
+        </div>
+        <ul class="svc-list">
+          <li><button type="button" class="svc" aria-pressed="false">SARS TCS Application &amp; Reprint</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">SARS Bookings</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">SARS Nil Returns Declaration Only</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Capitec Business Account Support</button></li>
+        </ul>
+      </article>
+
+      <article class="cat reveal">
+        <div class="cat-head">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg></span>
+          <div><h3>Construction &amp; trades</h3><p>Industry registrations for builders and contractors.</p></div>
+          <span class="cat-count">5</span>
+        </div>
+        <ul class="svc-list">
+          <li><button type="button" class="svc" aria-pressed="false">CIDB Registration (Potentially Emerging)</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">CIDB Reprint</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">NHBRC</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">NHBRC Time Slot &amp; Booking</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">ECA Registration</button></li>
+        </ul>
+      </article>
+
+      <article class="cat reveal">
+        <div class="cat-head">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-landmark"/></svg></span>
+          <div><h3>Workplace &amp; regulatory</h3><p>The registrations regulators expect you to have.</p></div>
+          <span class="cat-count">5</span>
+        </div>
+        <ul class="svc-list">
+          <li><button type="button" class="svc" aria-pressed="false">COIDA Registration &amp; ROE Submissions</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Nature of Business Change (COIDA)</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">NCR</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">NCR Renewal</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">SNUPIT</button></li>
+        </ul>
+      </article>
+
+      <article class="cat reveal">
+        <div class="cat-head">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-pen"/></svg></span>
+          <div><h3>Brand &amp; growth</h3><p>Look professional and plan what comes next.</p></div>
+          <span class="cat-count">4</span>
+        </div>
+        <ul class="svc-list">
+          <li><button type="button" class="svc" aria-pressed="false">Business Profile</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Business Plan &amp; Remodeling</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Logo, Letterhead &amp; Business Email</button></li>
+          <li><button type="button" class="svc" aria-pressed="false">Business Support</button></li>
+        </ul>
+      </article>
+
+      <aside class="cat cat-cta on-dark reveal">
+        <h3>Not sure what your business needs?</h3>
+        <p>Tell us what you do and where you want to go. We'll tell you exactly which registrations apply — and quote you for only those.</p>
+        <a class="btn btn-gold" href="https://wa.me/27795444339?text=Hi%20LDT%20Consulting%2C%20I%27m%20not%20sure%20which%20services%20my%20business%20needs.%20Can%20you%20help%3F" target="_blank" rel="noopener">
+          <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>Ask us on WhatsApp
+        </a>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">How it works</p>
+      <h2>From enquiry to done in three steps.</h2>
+    </div>
+    <ol class="steps" data-stagger>
+      <li class="step reveal">
+        <div class="step-n" aria-hidden="true">1</div>
+        <h3>Tell us what you need</h3>
+        <p>Pick services above, or simply describe your business over WhatsApp, phone or email.</p>
+      </li>
+      <li class="step reveal">
+        <div class="step-n" aria-hidden="true">2</div>
+        <h3>Get your free quote</h3>
+        <p>We send a quotation tailored to your business needs, so you know the cost upfront.</p>
+      </li>
+      <li class="step reveal">
+        <div class="step-n" aria-hidden="true">3</div>
+        <h3>We handle the paperwork</h3>
+        <p>We prepare and submit everything, and keep you posted until your documents are ready.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PACKAGES / PRICING ============ -->
+<section class="section pricing" id="packages">
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Packages &amp; pricing</p>
+      <h2>Pick a starting point. We'll tailor the quote.</h2>
+      <p>Every business is different, so every price is quoted for your situation — free. These bundles are the most common places to start.</p>
+    </div>
+
+    <div class="plans" data-stagger>
+
+      <article class="plan reveal">
+        <h3>Start-Up</h3>
+        <p class="plan-for">For new businesses that want to be registered properly from day one.</p>
+        <div class="price"><strong>Free quote</strong><span>Tailored to your business</span></div>
+        <ul>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>New company registration</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>Company name reservation</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>MOI &amp; registration documents</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>SARS tax clearance (TCS)</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>Capitec business account support</li>
+        </ul>
+        <a class="btn btn-outline" href="https://wa.me/27795444339?text=Hi%20LDT%20Consulting%2C%20I%27d%20like%20a%20free%20quote%20for%20the%20Start-Up%20package." target="_blank" rel="noopener">Quote me for Start-Up</a>
+      </article>
+
+      <article class="plan featured on-dark reveal">
+        <span class="ribbon">Most complete</span>
+        <h3>Tender-Ready</h3>
+        <p class="plan-for">For businesses that want to bid for government and corporate work.</p>
+        <div class="price"><strong>Free quote</strong><span>Tailored to your business</span></div>
+        <ul>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>CSD registration &amp; user profile</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>B-BBEE application</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>SARS tax clearance (TCS)</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>COIDA registration</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>Business profile</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>Tender updates</li>
+        </ul>
+        <a class="btn btn-gold" href="https://wa.me/27795444339?text=Hi%20LDT%20Consulting%2C%20I%27d%20like%20a%20free%20quote%20for%20the%20Tender-Ready%20package." target="_blank" rel="noopener">Quote me for Tender-Ready</a>
+      </article>
+
+      <article class="plan reveal">
+        <h3>Contractor</h3>
+        <p class="plan-for">For builders and trades that need their industry registrations in order.</p>
+        <div class="price"><strong>Free quote</strong><span>Tailored to your business</span></div>
+        <ul>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>CIDB registration</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>NHBRC &amp; time slot booking</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>ECA registration</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>COIDA registration &amp; ROE submissions</li>
+          <li><span class="tick"><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg></span>CSD registration</li>
+        </ul>
+        <a class="btn btn-outline" href="https://wa.me/27795444339?text=Hi%20LDT%20Consulting%2C%20I%27d%20like%20a%20free%20quote%20for%20the%20Contractor%20package." target="_blank" rel="noopener">Quote me for Contractor</a>
+      </article>
+
+    </div>
+
+    <p class="plans-note reveal">Only need one or two things? <a href="#services">Build your own quote from the full service list</a>.</p>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section voices on-dark" id="testimonials">
+  <svg class="watermark" viewBox="0 0 200 110" aria-hidden="true"><use href="#ldt-mark"/></svg>
+  <div class="wrap">
+    <div class="head reveal">
+      <p class="eyebrow">Testimonials</p>
+      <h2>Trusted by business owners like you.</h2>
+      <p>Your business, our priority — here's what that looks like from the client's side.</p>
+    </div>
+
+    <!-- SAMPLE TESTIMONIALS: replace the quotes, names and roles below with real client feedback before publishing. -->
+    <div class="quotes" data-stagger>
+
+      <figure class="quote reveal">
+        <div class="quote-top">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <span class="client-badge"><svg class="mark" viewBox="0 0 200 110" aria-hidden="true"><use href="#ldt-mark"/></svg>Client</span>
+        </div>
+        <blockquote>I came with nothing but a business idea. LDT registered the company, sorted out my tax clearance and helped me open the business account. I didn't stand in a single queue.</blockquote>
+        <figcaption>
+          <span class="avatar" aria-hidden="true">TM</span>
+          <span><strong>Thabo M.</strong><span>Founder, logistics start-up</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="quote reveal">
+        <div class="quote-top">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <span class="client-badge"><svg class="mark" viewBox="0 0 200 110" aria-hidden="true"><use href="#ldt-mark"/></svg>Client</span>
+        </div>
+        <blockquote>We kept missing tenders because our paperwork wasn't in order. LDT got our CSD, B-BBEE and COIDA sorted, and now the tender updates come straight to us.</blockquote>
+        <figcaption>
+          <span class="avatar" aria-hidden="true">NK</span>
+          <span><strong>Nomsa K.</strong><span>Owner, cleaning services company</span></span>
+        </figcaption>
+      </figure>
+
+      <figure class="quote reveal">
+        <div class="quote-top">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <span class="client-badge"><svg class="mark" viewBox="0 0 200 110" aria-hidden="true"><use href="#ldt-mark"/></svg>Client</span>
+        </div>
+        <blockquote>CIDB and NHBRC used to be a headache every time. Now I send one WhatsApp and it's handled — quickly, accurately and at a fair price.</blockquote>
+        <figcaption>
+          <span class="avatar" aria-hidden="true">PV</span>
+          <span><strong>Pieter V.</strong><span>Director, construction company</span></span>
+        </figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="contact-card on-dark reveal">
+      <div>
+        <p class="eyebrow">Get in touch</p>
+        <h2>Free quote <em>available.</em></h2>
+        <p class="lede">Contact LDT Consulting for a quotation tailored to your business needs. Your business matters.</p>
+      </div>
+      <div class="contact-list">
+        <a class="contact-row" href="https://wa.me/27795444339?text=Hi%20LDT%20Consulting%2C%20I%27d%20like%20a%20free%20quote%20for%20my%20business." target="_blank" rel="noopener">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></span>
+          <span><small>WhatsApp us</small><strong>079 544 4339</strong></span>
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="contact-row" href="tel:0502040601">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></span>
+          <span><small>Call us</small><strong>050 204 0601</strong></span>
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="contact-row" href="mailto:dlakude3@live.com?subject=Quote%20request">
+          <span class="tile"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></span>
+          <span><small>Email us</small><strong>dlakude3@live.com</strong></span>
+          <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+      </div>
+      <svg class="edge" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#F2BC2E" d="M0 118C360 126 1000 112 1440 40 1000 100 360 118 0 118Z"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer on-dark">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="brand" href="#top" aria-label="LDT Consulting — back to top">
+          <svg class="mark" viewBox="0 0 200 110" aria-hidden="true"><use href="#ldt-mark"/></svg>
+          <span class="brand-word">Consulting</span>
+        </a>
+        <p class="tagline">Your business • Our priority</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#why">Why LDT</a>
+        <a href="#services">Services</a>
+        <a href="#packages">Packages</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="tel:0502040601">050 204 0601</a>
+        <a href="https://wa.me/27795444339" target="_blank" rel="noopener">WhatsApp 079 544 4339</a>
+        <a href="mailto:dlakude3@live.com">dlakude3@live.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="yr"></span> LDT Consulting. All rights reserved.</span>
+      <span>Company registration &amp; business support services</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating quote bar -->
+<div class="quote-bar" id="quoteBar" role="region" aria-label="Your quote request">
+  <p aria-live="polite"><strong id="quoteNum">0</strong> <span id="quoteLabel">services selected</span></p>
+  <button type="button" class="qb-clear" id="quoteClear">Clear</button>
+  <a class="btn btn-gold btn-sm" id="quoteSend" href="https://wa.me/27795444339" target="_blank" rel="noopener">Get quote <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></a>
+</div>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nav = document.getElementById('nav');
+  var bar = document.querySelector('.progress');
+  var art = document.querySelector('.hero-art');
+
+  /* Nav state, scroll progress, gentle hero parallax */
+  var ticking = false;
+  function onScroll() {
+    var y = window.scrollY || 0;
+    nav.classList.toggle('scrolled', y > 24);
+    var max = root.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+    if (!reduce && art && y < window.innerHeight * 1.2) {
+      art.style.setProperty('--py', (y * 0.07).toFixed(1) + 'px');
+    }
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }, { passive: true });
+  window.addEventListener('resize', onScroll);
+  onScroll();
+
+  /* Mobile menu */
+  var menuBtn = document.querySelector('.menu-btn');
+  function closeMenu() {
+    nav.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }
+  menuBtn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  document.querySelectorAll('.nav-links a, .nav-cta .btn').forEach(function (a) {
+    a.addEventListener('click', closeMenu);
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+
+  /* Scroll reveal with stagger */
+  document.querySelectorAll('[data-stagger]').forEach(function (group) {
+    Array.prototype.forEach.call(group.children, function (child, i) {
+      child.style.setProperty('--d', (i % 6) * 80 + 'ms');
+    });
+  });
+  var reveals = document.querySelectorAll('.reveal');
+  function settle(el) {
+    var delay = parseInt(el.style.getPropertyValue('--d'), 10) || 0;
+    el.classList.add('in');
+    setTimeout(function () { el.classList.remove('reveal', 'in'); }, 1000 + delay);
+  }
+  if ('IntersectionObserver' in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { io.unobserve(e.target); settle(e.target); }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.remove('reveal'); });
+  }
+
+  /* Count-up stats */
+  if ('IntersectionObserver' in window && !reduce) {
+    var cio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        cio.unobserve(e.target);
+        var el = e.target, end = +el.dataset.count, t0 = performance.now(), dur = 1300;
+        (function step(t) {
+          var p = Math.min(1, (t - t0) / dur);
+          el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+          if (p < 1) requestAnimationFrame(step);
+        })(t0);
+      });
+    }, { threshold: 0.6 });
+    document.querySelectorAll('[data-count]').forEach(function (el) { cio.observe(el); });
+  }
+
+  /* Quote builder */
+  var WA = 'https://wa.me/27795444339?text=';
+  var selected = [];
+  var qBar = document.getElementById('quoteBar');
+  var qNum = document.getElementById('quoteNum');
+  var qLabel = document.getElementById('quoteLabel');
+  var qSend = document.getElementById('quoteSend');
+  var svcButtons = document.querySelectorAll('.svc');
+
+  function updateQuote() {
+    var n = selected.length;
+    qBar.classList.toggle('show', n > 0);
+    qNum.textContent = n;
+    qLabel.textContent = n === 1 ? 'service selected' : 'services selected';
+    var msg = "Hi LDT Consulting, I'd like a free quote for:\n" +
+      selected.map(function (s) { return '• ' + s; }).join('\n');
+    qSend.href = WA + encodeURIComponent(msg);
+  }
+  svcButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var name = btn.textContent.trim();
+      var on = btn.getAttribute('aria-pressed') !== 'true';
+      btn.setAttribute('aria-pressed', String(on));
+      if (on) { selected.push(name); }
+      else { selected = selected.filter(function (s) { return s !== name; }); }
+      updateQuote();
+    });
+  });
+  document.getElementById('quoteClear').addEventListener('click', function () {
+    selected = [];
+    svcButtons.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    updateQuote();
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
